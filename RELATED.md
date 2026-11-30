@@ -25,3 +25,7 @@
 ## 自repoの公開データ
 
 - data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes）
+
+## 追記（2026-12-01）：民謡レーダーの分離
+
+レーダーアプリは bonsai/minyo-radar（https://github.com/bonsai/minyo-radar）へ分離しました。この repo は街道・スポットデータの正本です。minyo-radar はこちらの data/*.json を参照します（複製しません）。

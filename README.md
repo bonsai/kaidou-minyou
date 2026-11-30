@@ -20,3 +20,7 @@
 ## 関連repo（疎結合の連携）
 
 民謡の4repoはコードをimportし合わず、契約とリンクだけでつながる。役割分担と共有契約は [RELATED.md](RELATED.md) を参照（登録簿と契約の正本はハブ neo-minyo-land の docs/repo-map）。
+
+## レーダーアプリの分離（2026-12-01）
+
+レーダーアプリ本体（src/www、app.html、APK化、spec、CM）は **bonsai/minyo-radar** へ分離し、正本はあちらになりました。この repo（kaidou-minyou）は街道・スポットデータの正本として残ります。当面、こちらのアプリファイルと Pages 公開はそのまま維持します。

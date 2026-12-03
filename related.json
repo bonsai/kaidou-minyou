@@ -1,29 +1,34 @@
 {
- "repo": "bonsai/kaidou-minyou",
- "url": "https://github.com/bonsai/kaidou-minyou",
- "role": "場所 ― 民謡スポットと街道ルートのデータ、民謡レーダー（位置ゲーム）アプリ",
- "links": [
-  {
-   "repo": "bonsai/neo-minyo-land",
-   "url": "https://github.com/bonsai/neo-minyo-land",
-   "relation": "ハブ。登録簿 repo-map と共有契約の正本"
-  },
-  {
-   "repo": "bonsai/zenkoku-seiha",
-   "url": "https://github.com/bonsai/zenkoku-seiha",
-   "relation": "スポットに紐づく曲・音源・ボーンデータの置き場"
-  },
-  {
-   "repo": "bonsai/min-yoh-abc",
-   "url": "https://github.com/bonsai/min-yoh-abc",
-   "relation": "スポットや曲が出版物になるときの正本"
-  }
- ],
- "shared_keys": [
-  "prefecture_jis_code",
-  "prefecture_name",
-  "cross_ref:<repo>:<id-or-path>"
- ],
- "contract_canonical": "bonsai/neo-minyo-land:docs/repo-map.json",
- "public_data": "data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes）"
+  "repo": "bonsai/kaidou-minyou",
+  "url": "https://github.com/bonsai/kaidou-minyou",
+  "role": "街道・民謡スポットデータの正本、奈良の音声ナビ「迷っていいとも！」",
+  "links": [
+    {
+      "repo": "bonsai/minyo-radar",
+      "url": "https://github.com/bonsai/minyo-radar",
+      "relation": "民謡レーダー本体、位置ゲーム、GUI、APK"
+    },
+    {
+      "repo": "bonsai/neo-minyo-land",
+      "url": "https://github.com/bonsai/neo-minyo-land",
+      "relation": "ハブ。登録簿 repo-map と共有契約の正本"
+    },
+    {
+      "repo": "bonsai/zenkoku-seiha",
+      "url": "https://github.com/bonsai/zenkoku-seiha",
+      "relation": "スポットに紐づく曲・音源・ボーンデータの正本"
+    },
+    {
+      "repo": "bonsai/min-yoh-abc",
+      "url": "https://github.com/bonsai/min-yoh-abc",
+      "relation": "スポットや曲が出版物になるときの正本"
+    }
+  ],
+  "shared_keys": [
+    "prefecture_jis_code",
+    "prefecture_name",
+    "cross_ref:<repo>:<id-or-path>"
+  ],
+  "contract_canonical": "bonsai/neo-minyo-land:docs/repo-map.json",
+  "public_data": "data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes）"
 }

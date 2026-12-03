@@ -7,8 +7,12 @@
 
 ## 公開（GitHub Pages）
 
-- トップ: https://bonsai.github.io/kaidou-minyou/
-- 音声ナビ「迷っていいとも！」: https://bonsai.github.io/kaidou-minyou/voice-navi.html
+サイト構成（2026-12-03 再編）：メインは音声ナビ voice-navi.html のみ。トップはその入口に徹する最小構成とし、旧トップにあった企画説明は分離した。
+
+- トップ（入口）: https://bonsai.github.io/kaidou-minyou/
+- **メイン＝奈良音声「迷っていいとも！」**: https://bonsai.github.io/kaidou-minyou/voice-navi.html ― 奈良の音声案内はこのページが担う（奈良音声＝voice-navi＝迷っていいとも！）
+- **和歌山サブカルレーダー（別 repo）**: https://bonsai.github.io/wakayama-subcul-radar/（bonsai/wakayama-subcul-radar）― 和歌山のサブカルスポット16件をレーダーで見せるページ。和歌山のレーダーは民謡ではなくサブカルで、別 repo に分離した（民謡のレーダーは bonsai/minyo-radar に既にあるため）
+- 民謡レーダー（別 repo）: bonsai/minyo-radar ― 民謡のレーダーアプリ本体（全国展開）
 - 要件: [MRD（市場・利用者要件）](https://github.com/bonsai/kaidou-minyou/issues/9) ／ [PRD（製品要件）](https://github.com/bonsai/kaidou-minyou/issues/10)
 
 ## データ
@@ -18,7 +22,7 @@
 
 座標の精度は `coord_accuracy` で区別する（geocoded＝取得済み／area＝地名レベルの概略・要検証）。
 
-## 音声ナビ「迷っていいとも！」（voice-navi.html）
+## 音声ナビ「迷っていいとも！」（voice-navi.html）＝奈良音声・サイトのメイン
 
 アプリ名は「迷っていいとも！」（本人の命名、2026-12-03。「笑っていいとも！」のもじりで、迷子を音で助けるアプリの名前）。
 

@@ -1,0 +1,10 @@
+# GitHub Pages の公開対象を voice-navi.html（音声ナビ）のみに絞る設定。
+# 以下の GUI ページはファイル自体を repo に残したまま、Pages では公開しない
+# （音声とレーダーの完全分離、2026-12-03 本人確定。レーダーは bonsai/minyo-radar 側）。
+exclude:
+  - app.html
+  - cm.html
+  - network.html
+  - region-map.html
+  - wakayama-map.html
+  - voice-navi-gui.html

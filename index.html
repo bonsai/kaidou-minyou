@@ -24,6 +24,7 @@
   th, td { border-bottom: 1px solid #2c5a36; padding: 8px 6px; text-align: left; }
   th { color: #9fd6a8; }
   .note { font-size: 13px; color: #a9c4ad; }
+  main a { color: #ffd166; font-weight: bold; }
   .steps { counter-reset: s; list-style: none; padding: 0; }
   .steps li { counter-increment: s; margin: 10px 0; padding-left: 44px; position: relative; }
   .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: #58b368; color: #0d1b12; font-weight: bold; text-align: center; line-height: 30px; }
@@ -135,6 +136,13 @@
       <tr><td>みかん摘み唄</td><td>有田</td><td>紀伊路</td></tr>
     </table>
     <p class="note">未収録：地搗唄・筏節（見つからず）。白浜節は沖縄の同名曲と区別して除外。座標はすべて町レベルの概略（area）で、要検証。</p>
+  </section>
+
+  <section>
+    <h2>音声ナビ（スカウター統合）</h2>
+    <p>歩きながら使う音声ナビ。スポットに近づくとピング音が速く・高くなり（方角はステレオの左右で分かる）、スポットのチェックイン半径（300〜500m）に入ると曲名を音声合成で案内する。画面を見ない「音のみナビ」モードつき。奈良のスポット8件を主対象に、全36スポット（5県）を県ボタンで切り替えて使える。曲データは <code>data/spot-songs.json</code> で zenkoku-seiha の曲と接続している（奈良は8件中7件に曲が接続）。</p>
+    <p>もとは bonsai/minyo-radar の独立ページ「スカウター（音のみナビ）」として作られたが、2026-12-03 の方針転換により、この repo（街道民謡）の「音声ナビ」として統合された。</p>
+    <p><a href="voice-navi.html">▶ 音声ナビを開く（voice-navi.html）</a></p>
   </section>
 
   <section>
